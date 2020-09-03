@@ -45,7 +45,7 @@ const ContainedButton = ({
       endIcon={loading && (
         <CircularProgress
           color={color === 'primary' ? 'secondary' : 'primary'}
-          size={22}
+          size={16}
           className={classes.leftMargin} />
       )} />
   );
